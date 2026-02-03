@@ -1,0 +1,15 @@
+shiny
+seaborn
+pandas
+shinywidgets
+faicons
+plotly
+numpy
+fastparquet
+pyarrow
+kaleido
+scipy
+scikit-learn
+matplotlib
+h5py
+networkx
